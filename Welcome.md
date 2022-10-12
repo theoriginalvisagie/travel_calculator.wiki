@@ -8,4 +8,4 @@ You can navigate to the User Docs to get started on how to use the system.
 
 ## Developers:
 
-You can navigate to the Developer Docs to get started
+You can navigate to the [Developer Docs](https://github.com/theoriginalvisagie/travel_calculator/wiki/Developers) to get started
