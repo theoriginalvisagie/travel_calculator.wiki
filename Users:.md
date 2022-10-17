@@ -2,6 +2,11 @@
 
 Follow along with these instructions to get started with using the system.
 
+1. [Logging in / Creating an account](https://github.com/theoriginalvisagie/travel_calculator/wiki/Users:#logging-in--creating-an-account)
+2. [The Home Page](https://github.com/theoriginalvisagie/travel_calculator/wiki/Users:#the-home-page)
+3. [Setting up the system](https://github.com/theoriginalvisagie/travel_calculator/wiki/Users:#setting-up-the-system)
+4. [Adding Employees](https://github.com/theoriginalvisagie/travel_calculator/wiki/Users:#adding-employees)
+
 ## Logging in / Creating an account
 
 When you first land on the Login Screen you have three options.
