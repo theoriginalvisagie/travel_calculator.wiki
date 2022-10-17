@@ -46,3 +46,39 @@ Fill in the following details:
 4. Confirm your chosen password.
 
 When you have finished entering the relevant information click on the button that says "Sign Up". If everything is correct you will receive a message sating that you have created an account and will be redirected back to the login page to log into your account.
+
+## The Home Page
+
+The Home page is where you will land when you have logged into your account.
+
+![Screenshot_7](https://user-images.githubusercontent.com/67701001/196246780-d5f90015-fdac-4853-83fa-41278f339b61.png)
+
+1. The main way to navigate between different modules of the system.
+2. If a module has a submenu you will be able to access it by clicking on the up down arrows.
+3. Main tabs for current module.
+4. Sub tabs for current module.
+5. Date filter for displayed data.
+6. Dropdown for extra options related to your account.
+7. Manual add for data.
+
+## Setting up the system.
+
+In order to start using the system to calculate your employees total travel allowance, we will need to set up the system first.
+
+Navigate on the left side menu and click on the up down arrows. You will see the following options
+ - Departments
+ - Transport Type
+
+![Screenshot_8](https://user-images.githubusercontent.com/67701001/196247615-459fc55d-8cd3-479a-9dc7-75072ee79d44.png)
+
+Click on Departments and you will be redirected to set up the different departments of your organization.
+
+![Screenshot_10](https://user-images.githubusercontent.com/67701001/196248953-c6d26f7b-0b62-4c20-aaa0-0b395e9fb49f.png)
+
+1. Edit the current record
+2. Remove the current record
+3. Add a new record
+
+When you want to add a new record, click on the green "Add Entry" button and a pop up will appear and fill in the information and click on save.
+
+![Screenshot_9](https://user-images.githubusercontent.com/67701001/196249196-ee85d702-8748-4944-a95c-357ff1ee3281.png)
