@@ -30,5 +30,19 @@ If the system finds your details you will be asked enter a new password and the 
 
 ![Screenshot_4](https://user-images.githubusercontent.com/67701001/196244849-1755b284-dd57-4fa4-950a-4cedff0ac033.png)
 
-After you have entered all the correct information click on Reset and you will have reset your password and can proceed to login to your account
+After you have entered all the correct information click on Reset and you will have reset your password and can proceed to login to your account.
 
+### Registering a new account.
+Click on the option that says Sign Up.
+
+![Screenshot_5](https://user-images.githubusercontent.com/67701001/196245080-f6efb997-babc-4305-9563-ce13b6649f37.png)
+
+![Screenshot_6](https://user-images.githubusercontent.com/67701001/196245541-4effc36e-68bf-4f9d-95da-7c298aef9107.png)
+
+Fill in the following details:
+1.  A username (will appear in green if it is available).
+2. Your email address (will appear in green if not previously used).
+3. Password (Follow the instructions that pop up as you start typing).
+4. Confirm your chosen password.
+
+When you have finished entering the relevant information click on the button that says "Sign Up". If everything is correct you will receive a message sating that you have created an account and will be redirected back to the login page to log into your account.
