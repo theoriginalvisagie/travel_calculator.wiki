@@ -71,7 +71,10 @@ Navigate on the left side menu and click on the up down arrows. You will see the
 
 ![Screenshot_8](https://user-images.githubusercontent.com/67701001/196247615-459fc55d-8cd3-479a-9dc7-75072ee79d44.png)
 
-Click on Departments and you will be redirected to set up the different departments of your organization.
+### Departments:
+This is where you will add all the the different departments of your organization that your employees belong to.
+
+Click on Departments and you will be redirected to set them up.
 
 ![Screenshot_10](https://user-images.githubusercontent.com/67701001/196248953-c6d26f7b-0b62-4c20-aaa0-0b395e9fb49f.png)
 
@@ -82,3 +85,27 @@ Click on Departments and you will be redirected to set up the different departme
 When you want to add a new record, click on the green "Add Entry" button and a pop up will appear and fill in the information and click on save.
 
 ![Screenshot_9](https://user-images.githubusercontent.com/67701001/196249196-ee85d702-8748-4944-a95c-357ff1ee3281.png)
+
+### Transport Types:
+In this section you will set up all the different transport types that your employees use.
+
+**NB!** The system uses an API to get the latest data available for the different transport options.
+
+Click on the submenu item under Employees called Transport types.
+
+![Screenshot_11](https://user-images.githubusercontent.com/67701001/196254220-fc438f17-a726-471d-80b4-063d34b6c6c7.png)
+
+You will see the following screen pop up:
+
+![Screenshot_12](https://user-images.githubusercontent.com/67701001/196254996-36a05557-0328-4346-8e7c-e8e015672386.png)
+
+1. The orange sync button syncs the data in the database with the data from the API. the date next to it is when last the data was updated.
+2. Add a new transport type
+3. Edit/Remove a record from the database.
+
+When you click on the sync button a message will appear indicating that the data has successfully synced:  
+
+![Screenshot_13](https://user-images.githubusercontent.com/67701001/196256795-7ad1f3ab-89bc-4ef4-a4f5-e9b5e491708d.png)
+
+After everything is set up and done syncing, we can move on to the next step by adding employees.
+
