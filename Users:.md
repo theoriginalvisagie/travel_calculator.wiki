@@ -2,7 +2,7 @@
 
 Follow along with these instructions to get started with using the system.
 
-## **Logging in / Creating an account**
+## Logging in / Creating an account
 
 When you first land on the Login Screen you have three options.
 
@@ -137,10 +137,22 @@ The following information can be entered into their respective fields:
  - Contact Number
  - Department: The department this employee belongs to in your organization
  - Workdays Per Week: The amount of days the employee comes into the office
- - Workdays: The days the employee comes into the office i.e. Monday, Tuesday etc
+ - Workdays: The days the employee comes into the office i.e. Monday, Tuesday etc.
  - Default Transport Method: The transport method this employee uses to commute to and from the office
  - Default Distance: The distance the employee travels to the office **NB** this is one way i.e. to the office **OR** from the office
  - Travel Allowance: Yes/No Does the employee get a travel allowance
  - Start Allowance From: The start date from when the employee was given a travel allowance.
 
 Once you are done filling in all the relevant information, scroll down and click on the green "Save" button.
+
+Once you are done adding your employees, you can now either continue using the system, or go and view additional information/settings of each employee.
+
+To view additional information/settings, click on the blue "View" button at the end of the row of the employee.
+
+![Screenshot_17](https://user-images.githubusercontent.com/67701001/196260414-d4051ac8-9571-4058-8955-c39097cb4595.png)
+
+This will take you to the following screen:
+
+![Screenshot_18](https://user-images.githubusercontent.com/67701001/196261329-4318ff88-8894-48a5-b118-b97f039754f4.png)
+
+
