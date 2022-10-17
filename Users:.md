@@ -6,6 +6,7 @@ Follow along with these instructions to get started with using the system.
 2. [The Home Page](https://github.com/theoriginalvisagie/travel_calculator/wiki/Users:#the-home-page)
 3. [Setting up the system](https://github.com/theoriginalvisagie/travel_calculator/wiki/Users:#setting-up-the-system)
 4. [Adding Employees](https://github.com/theoriginalvisagie/travel_calculator/wiki/Users:#adding-employees)
+5. [Getting Travel Allowance Data](https://github.com/theoriginalvisagie/travel_calculator/wiki/Users:#getting-travel-allowance-data)
 
 ## Logging in / Creating an account
 
