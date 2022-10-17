@@ -32,7 +32,7 @@ If the system finds your details you will be asked enter a new password and the 
 
 After you have entered all the correct information click on Reset and you will have reset your password and can proceed to login to your account.
 
-### Registering a new account.
+### Registering a new account
 Click on the option that says Sign Up.
 
 ![Screenshot_5](https://user-images.githubusercontent.com/67701001/196245080-f6efb997-babc-4305-9563-ce13b6649f37.png)
@@ -61,7 +61,7 @@ The Home page is where you will land when you have logged into your account.
 6. Dropdown for extra options related to your account.
 7. Manual add for data.
 
-## Setting up the system.
+## Setting up the system
 
 In order to start using the system to calculate your employees total travel allowance, we will need to set up the system first.
 
@@ -71,7 +71,7 @@ Navigate on the left side menu and click on the up down arrows. You will see the
 
 ![Screenshot_8](https://user-images.githubusercontent.com/67701001/196247615-459fc55d-8cd3-479a-9dc7-75072ee79d44.png)
 
-### Departments:
+### Departments
 This is where you will add all the the different departments of your organization that your employees belong to.
 
 Click on Departments and you will be redirected to set them up.
@@ -86,7 +86,7 @@ When you want to add a new record, click on the green "Add Entry" button and a p
 
 ![Screenshot_9](https://user-images.githubusercontent.com/67701001/196249196-ee85d702-8748-4944-a95c-357ff1ee3281.png)
 
-### Transport Types:
+### Transport Types
 In this section you will set up all the different transport types that your employees use.
 
 **NB!** The system uses an API to get the latest data available for the different transport options.
@@ -108,4 +108,25 @@ When you click on the sync button a message will appear indicating that the data
 ![Screenshot_13](https://user-images.githubusercontent.com/67701001/196256795-7ad1f3ab-89bc-4ef4-a4f5-e9b5e491708d.png)
 
 After everything is set up and done syncing, we can move on to the next step by adding employees.
+
+## Adding Employees
+
+Click on the word "Employees" on the left hand menu. This will redirect you to the page where you can add all the employees in your current organization.
+
+![Screenshot_14](https://user-images.githubusercontent.com/67701001/196258210-aaf17844-ace3-4cb3-a317-5c8f5564994c.png)
+
+You will land on the following page:
+
+![Screenshot_15](https://user-images.githubusercontent.com/67701001/196258469-160decc3-e663-400e-bd56-db6f2eb36a5d.png)
+
+1. Add a new employee
+2. Edit/Remove current record
+3. View additional settings/data of selected employee
+
+When adding a new employee, click on the green "Add Entry" button in the top left of the screen.
+
+You will see the following pop up:
+
+![Screenshot_16](https://user-images.githubusercontent.com/67701001/196258861-0d5dc5fa-89ad-43ca-ae52-efb05ba6b62b.png)
+
 
