@@ -207,3 +207,39 @@ You can either approve or deny a record for each employee, you will see that the
 ### Manual entry of a record:
 If need be you can add a manual entry for a specific date for an employee.
 
+
+## Overview
+
+This is where you will see all the data to keep your employees happy and to make sure you pay them the correct amount for their travel allowance.
+
+Navigate and click on the "Overview" tab next to Daily allowance.
+
+![Screenshot_21](https://user-images.githubusercontent.com/67701001/196268151-bbe8d295-94a5-4fe9-a920-91475889e2f7.png)
+
+You will be presented with the following screen:
+
+![Screenshot_22](https://user-images.githubusercontent.com/67701001/196268407-a4d1af28-96b3-4aba-9ee2-69caf51c51d0.png)
+
+1. Date filter
+2. Grid/List View for the data
+3. Export option
+
+### Date Filter
+Here you can set the data to filter according to a specified date range. It is by default set to from the 1st of the current month up till the current day.
+
+### Grid/List View for the data
+Different Views for the data.
+
+In Grid View the data will be displayed as follows: 
+
+![Screenshot_23](https://user-images.githubusercontent.com/67701001/196268869-609cf748-8b3c-439b-87b6-60887b194d55.png)
+
+In List View the data will be displayed as follows: 
+
+![Screenshot_24](https://user-images.githubusercontent.com/67701001/196269377-ac3ce9cb-cbd8-4bfb-a192-440f4e32442c.png)
+
+### Export option
+When you click on this button the data between the selected dates will be exported to a CSV file and you will be prompt to download it.
+
+
+
