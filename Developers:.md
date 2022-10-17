@@ -36,17 +36,17 @@ The folder structure is as follows:
 ![Screenshot_25](https://user-images.githubusercontent.com/67701001/196273078-8789b4fc-dfad-4705-a434-be7b378d53cf.png)
 
  - admin
-   > - Ajax: _global ajax functions being used_
-   > - AppImages: _Default images being used i.e. logos_
-   > - Includes: _Headers/Footers_
-   > - Libraries
-   > - Modules: _The main bread_
-   > - script: _Global JavaScript_
-   > - style: _Global Style_
-   > - SYSTEMREC: _All additional images/docs are stored here_
-   > - .htacess
-   > - controller.php: _The main brain of the system_
-   > - includes.php: _All global includes_
+  > - Ajax: _global ajax functions being used_
+  > - AppImages: _Default images being used i.e. logos_
+  > - Includes: _Headers/Footers_
+  > - Libraries
+  > - Modules: _The main bread_
+  > - script: _Global JavaScript_
+  > - style: _Global Style_
+  > - SYSTEMREC: _All additional images/docs are stored here_
+  > - .htacess
+  > - controller.php: _The main brain of the system_
+  > - includes.php: _All global includes_
  - .htaccess
  - config.php: _DB Information, Default url's_
  - forgot_password.php
