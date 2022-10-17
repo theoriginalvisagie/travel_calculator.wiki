@@ -129,4 +129,18 @@ You will see the following pop up:
 
 ![Screenshot_16](https://user-images.githubusercontent.com/67701001/196258861-0d5dc5fa-89ad-43ca-ae52-efb05ba6b62b.png)
 
+The following information can be entered into their respective fields: 
+ - First Name
+ - Middle Name
+ - Last Name
+ - Email
+ - Contact Number
+ - Department: The department this employee belongs to in your organization
+ - Workdays Per Week: The amount of days the employee comes into the office
+ - Workdays: The days the employee comes into the office i.e. Monday, Tuesday etc
+ - Default Transport Method: The transport method this employee uses to commute to and from the office
+ - Default Distance: The distance the employee travels to the office **NB** this is one way i.e. to the office **OR** from the office
+ - Travel Allowance: Yes/No Does the employee get a travel allowance
+ - Start Allowance From: The start date from when the employee was given a travel allowance.
 
+Once you are done filling in all the relevant information, scroll down and click on the green "Save" button.
