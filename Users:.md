@@ -2,7 +2,7 @@
 
 Follow along with these instructions to get started with using the system.
 
-## Logging in / Creating an account.
+## **Logging in / Creating an account**
 
 When you first land on the Login Screen you have three options.
 
