@@ -155,4 +155,9 @@ This will take you to the following screen:
 
 ![Screenshot_18](https://user-images.githubusercontent.com/67701001/196261329-4318ff88-8894-48a5-b118-b97f039754f4.png)
 
+1. The current Employee you are viewing 
+2. The subcategories of information pertaining to the current employee **NB** when changing information the system automatically save the new data.
+3. a - Choose a photo for the employee
+3. b - upload the chosen photo to the system
 
+Once all of this data is entered we can now go and see how much we need to pay each employee their travel allowance.
