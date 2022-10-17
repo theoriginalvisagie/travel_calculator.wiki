@@ -7,21 +7,21 @@ Here we will run through all the important parts to get you up and running with 
 ## Important Information:
 
 ### System Information:
- - PHP Version built upon: php8
+ - PHP Version built upon: _php8_
  - Database: MySQL
- - Framework Version: v1.0.0
+ - Framework Version: _v1.0.0_
 
 ### Libraries Used:
- - jQuery v3.6.0
- - FontAwesome v6.1.1
- - Bootstrap v5.2
- - SweetAlert2 v11
+ - jQuery _v3.6.0_
+ - FontAwesome _v6.1.1_
+ - Bootstrap _v5.2_
+ - SweetAlert2 _v11_
  
 ### Custom Built Libraries:
- - MySQL v1.0
- - InterfaceComponents v1.0
- - GlobalOperations v1.0
- - ImmortalCSS v1.0 
+ - MySQL _v1.0_
+ - InterfaceComponents _v1.0_
+ - GlobalOperations _v1.0_
+ - ImmortalCSS _v1.0_ 
 
 ## Getting Started:
 
