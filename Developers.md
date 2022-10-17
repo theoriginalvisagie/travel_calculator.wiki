@@ -2,6 +2,8 @@
 
 Here we will run through all the important parts to get you up and running with building your first app with the framework.
 
+**NB! Please note that this version of the framework is still in the Beta phase and important updates will be released.**
+
 ## Important Information:
 
 ### System Information:
