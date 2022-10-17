@@ -166,3 +166,43 @@ This will take you to the following screen:
 3. b - upload the chosen photo to the system
 
 Once all of this data is entered we can now go and see how much we need to pay each employee their travel allowance.
+
+## Getting Travel Allowance Data
+
+On the left hand menu click on the option that says "Home".
+
+![Screenshot_19](https://user-images.githubusercontent.com/67701001/196263438-b3c1c4b4-85b6-4361-bd8b-a55f1dac7924.png)
+
+The following screen will appear:
+
+![Screenshot_20](https://user-images.githubusercontent.com/67701001/196263935-b37ca581-ec58-40d2-a5c9-168969feec5e.png)
+1. The main tabs
+2. Sub Tabs
+3. Date filter
+4. Current Status of each record
+5. Actions to take for each record
+6. Manual entry of a record
+
+### Main Tabs:
+These tabs differentiate between the daily approval which is where every day a new set of data will appear for that current day, stating what each employee should earn for that days travel and the current status of the record.
+
+### Sub Tabs:
+This is where you can choose to view all pending OR all Approved OR all Denied allowances.
+
+### Date filter:
+By default the date filter is set to the current day, however if there are other records you wish to see, change the first or last date to different days and click on the "Filter" button.
+
+### Current Status of each record:
+The records are grouped into three categories:
+ - Pending
+ - Approved
+ - Denied
+
+Only the approved records will be used to calculate the total allowance for each employee.
+
+### Actions to take for each record:
+You can either approve or deny a record for each employee, you will see that there are two records per employee. One for commuting to work and one from commuting from work.
+
+### Manual entry of a record:
+If need be you can add a manual entry for a specific date for an employee.
+
