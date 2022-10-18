@@ -259,7 +259,7 @@ All the relevant functions/methods that are pre built into the system are locate
 ![Screenshot_35](https://user-images.githubusercontent.com/67701001/196441679-21861bc0-e9e3-4d10-af6a-fe6b83933988.png)
 
 The folders/files are used for the following:
- - GlobalOperations: _Pre Built methods i.e. Calculating business days/ creating GUIDS etc.
+ - GlobalOperations: _Pre Built methods i.e. Calculating business days/ creating GUIDS etc._
  - ImmortalCSS: _Basic custom built theme for the system_
  - InterfaceComponents: _A couple of HTML elements that get's built with a simple function call. i.e. DropDowns, checkboxes, HTML tables etc._
  - MySQL: _A lightweight MySQL class that manages executing sql commands_
