@@ -85,6 +85,8 @@ Change the details and the system will through an error if something is wrong.
 
 Last thing to change within in config.php is the ```URLROOT``` variable.
 
+![Screenshot_32](https://user-images.githubusercontent.com/67701001/196425633-d3baf19e-4738-4265-acee-4b986b12dda7.png)
+
 When running locally all you do is replace the part after localhost with you project name and it should look like this.
 ```
 define("URLROOT", "http://localhost/Travel_Calculator");
@@ -125,7 +127,7 @@ RewriteRule !.(js|gif|jpg|png|css|eot|svg|ttf|woff|woff2|map|graph)$ admin/contr
 
 ### Step 4: Your First Module.
 
-The main brains of the system is controller.php. In order for the system to be able to display your module you will have to your database and insert a new record into the "modules" table.
+The main brains of the system is controller.php. In order for the system to be able to display your module you will have to go to your database and insert a new record into the "modules" table.
 
 ![Screenshot_27](https://user-images.githubusercontent.com/67701001/196420905-ce737fcf-0524-423e-a386-503ec598272c.png)
 
@@ -150,4 +152,9 @@ As you can see, the folder name is the same as object name in the table i.e. "Bi
 After that within the folder BiClass we created two more files, one called "index.php" and another called "BiClass.php".
 
 **NB!** It is important that your Module Folder and your Main class be named the same as the "object" field in your table.
+
+Once you have done this, you can navigate to your URL of where the project is stored within a browser and you can create a new account and you should see your module pop up on the left hand menu.
+
+![Screenshot_33](https://user-images.githubusercontent.com/67701001/196426280-7e6f423e-2b9e-4bb9-a0c3-4d6030361b4d.png)
+
 
