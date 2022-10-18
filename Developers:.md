@@ -186,6 +186,13 @@ function myFirstTable(){
 }
 ```
 
+The variables are as follows:
+ - $sql: The SQL statement you will be running
+ - $table: The table in your database that you will be selecting data from
+ - $name: The name of your HTML table element
+ - $dontShow: The columns of your selected database table that you wish not to display.
+ - $actions: Custom actions that you want to use instead of the systems default View/Edit/Remove ones.
+
 Navigate to your index.php page and include the following to lines at the top:
 
 ```
