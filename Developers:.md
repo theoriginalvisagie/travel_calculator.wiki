@@ -157,4 +157,91 @@ Once you have done this, you can navigate to your URL of where the project is st
 
 ![Screenshot_33](https://user-images.githubusercontent.com/67701001/196426280-7e6f423e-2b9e-4bb9-a0c3-4d6030361b4d.png)
 
+Let's create a simple table that will have CRUD capabilities.
+
+Navigate to your Newley created folder and open up the main class file. In here create your standard class structure and constructor:
+
+```
+<?php
+    class BiClass{
+        function __construct(){
+            
+        }        
+    }
+?>
+```
+
+After that create a function called "myFirstTable" and copy the code below into it.
+
+The full function should look as such:
+
+```
+function myFirstTable(){
+ $sql = "SELECT * FROM transport_types";
+ $table = "transport_types"
+ $name = "transport_types_table";
+ $dontShow = "id";
+ $actions = "";
+ createTable($sql, $table, $name, $dontShow, $actions, $view=true);
+}
+```
+
+Navigate to your index.php page and include the following to lines at the top:
+
+```
+require_once("includes.php");
+require_once("BiClass.php");
+```
+
+The first require is the global includes, this gives you access to the systems built-in libraries.
+
+The second one is your parent class that you have created.
+
+After that you will have to instantiate your class as an object and the clas the "myFirstTable" method.
+
+```
+$bi = new BiClass();
+$bi->myFirstTable();
+```
+
+After this you can refresh your page and you will see a table appearing with full Create Read Write and Update functionality.
+
+
+![Screenshot_34](https://user-images.githubusercontent.com/67701001/196438839-8f58cf55-9d5e-45eb-b93a-b5a3699db0f4.png)
+
+index.php full code:
+```
+<?php
+    require_once("includes.php");
+    require_once("BiClass.php");
+    $bi = new BiClass();
+
+    $bi->myFirstTable();
+?>
+```
+
+BiClass.php full code:
+```
+<?php
+    class BiClass{
+        function __construct(){
+            
+        }
+
+        function myFirstTable(){
+            $sql = "SELECT * FROM transport_types";
+            $table = "transport_types";
+            $name = "transport_types_table";
+            $dontShow = "id";
+            $actions = "";
+            createTable($sql, $table, $name, $dontShow, $actions, $view=true);
+        }
+        
+    }
+?>
+```
+
+
+
+
 
