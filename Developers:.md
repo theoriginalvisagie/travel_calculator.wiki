@@ -63,7 +63,61 @@ Head over to phpMyAdmin and create a new database, you can call it whatever you 
 
 The it is as simple as importing the SQL file that comes with this repo.
 
-### Step 3: Your First Module.
+### Step 3: Configuring Settings:
+We will need to change a couple of things in a couple of files in order for the system to know what routing to use and to which database it needs to connect.
+
+The files we are going to edit are as follows:
+1. config.php
+2. Top level .htAccess
+3. Admin level .htAccess
+4. controller.php
+
+Open up the config.php file and you will see right at the top are your database details.
+
+![Screenshot_30](https://user-images.githubusercontent.com/67701001/196423090-ada8b82f-2ded-4eba-bf8e-95c3ed66d767.png)
+
+They are as follows:
+ - DB_HOST: Server where your database is located, in our case, because we are running locally it is just "localhost"
+ - DB_USER: The username associated with your database
+ - DB_PASS: The password for your database
+ - DB_NAME: The name of your database.
+
+Change the details and the system will through an error if something is wrong.
+
+Next, your two .htAccess files.
+
+Open up both of them and change the following:
+
+![Screenshot_31](https://user-images.githubusercontent.com/67701001/196423954-1362cd1c-fc66-471c-927c-bb170ac3ceda.png)
+
+Change the part that says ```/project_name/``` to your project name, in our case it will be ```/Travel_Calculator/```.
+
+Change the part that says ```".:C:/path/to/project"``` to your path to your project. In our case it will be ```.:C:/xampp/htdocs/Travel_Calculator/```.
+
+Copy both these lines and past them into the second file.
+
+The first file should look as such:
+```
+RewriteEngine On
+RewriteBase /Travel_Calculator/
+Options +FollowSymLinks
+php_value include_path ".:C:/xampp/htdocs/Travel_Calculator/"
+```
+
+And the second file should look as such:
+```
+RewriteEngine On
+RewriteBase /Travel_Calculator/
+Options +FollowSymLinks
+php_value include_path ".:C:/xampp/htdocs/Travel_Calculator/"
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule !.(js|gif|jpg|png|css|eot|svg|ttf|woff|woff2|map|graph)$ admin/controller.php
+```
+
+### Step 4: Your First Module.
 
 The main brains of the system is controller.php. In order for the system to be able to display your module you will have to your database and insert a new record into the "modules" table.
 
