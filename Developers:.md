@@ -70,7 +70,6 @@ The files we are going to edit are as follows:
 1. config.php
 2. Top level .htAccess
 3. Admin level .htAccess
-4. controller.php
 
 Open up the config.php file and you will see right at the top are your database details.
 
@@ -83,6 +82,13 @@ They are as follows:
  - DB_NAME: The name of your database.
 
 Change the details and the system will through an error if something is wrong.
+
+Last thing to change within in config.php is the ```URLROOT``` variable.
+
+When running locally all you do is replace the part after localhost with you project name and it should look like this.
+```
+define("URLROOT", "http://localhost/Travel_Calculator");
+```
 
 Next, your two .htAccess files.
 
