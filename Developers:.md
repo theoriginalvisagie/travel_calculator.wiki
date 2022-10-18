@@ -250,7 +250,7 @@ BiClass.php full code:
 
 There you have created your very first CRUD.
 
-## Additional Information.
+## Additional Information:
 
 The system encompasses quite a couple of functionalities.
 
